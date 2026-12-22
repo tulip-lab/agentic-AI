@@ -48,7 +48,7 @@ Sampling variation, model updates, judge disagreement, and small datasets create
 
 ### From Concepts to Practice
 
-The practical uses Hugging Face evaluation tooling to compute repeatable measures while preserving examples for inspection. Define success and slices first, compare a baseline, and produce a short error taxonomy. A metric implementation can calculate a value; it cannot decide whether the value represents product success.
+The practical writes the main measures by hand and compares two versions of one system on the same questions. An optional part checks the numbers with the Hugging Face `evaluate` library. Define success and slices first, compare a baseline, and look for test questions that also appear in the training data. A metric implementation can calculate a value; it cannot decide whether the value represents product success.
 
 ### Suggested Readings
 
