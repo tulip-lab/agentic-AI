@@ -91,7 +91,7 @@ Image evaluation combines task alignment, visual quality, diversity, consistency
 
 ### From Concepts to Practice
 
-The diffusion practical compares a bounded customisation with an unchanged baseline across fixed prompts and seeds where supported. Review a set of outputs, disclose synthetic origin, record model and adapter versions, and separate subjective preference from task-specific acceptance criteria.
+The diffusion practical builds a small two-dimensional generator, so that you can see both failures of customisation: copying the examples and ignoring them. Review a set of outputs and not one good example, check what happens to an old concept, and complete a permission checklist before any use of real images.
 
 ### Suggested Readings
 
@@ -112,7 +112,7 @@ Speaker conditioning creates identity risks. Voice data may be biometric or pers
 
 ### From Concepts to Practice
 
-The speech practical inspects a small generation pipeline across ordinary and difficult text. Compare intelligibility and naturalness separately, record voice and model provenance, and evaluate consent and disclosure alongside audio quality. Do not treat a single pleasant clip as sufficient evidence.
+The speech practical builds simple vowel sounds, measures their pitch and level, and adds a hidden mark that can be lost after editing. A consent record decides whether a voice may be used for a purpose. No real voice is copied. In a real system, listeners must also judge clarity and naturalness.
 
 ### Suggested Readings
 
@@ -132,7 +132,7 @@ Benchmarks should reflect prompt lengths, output lengths, concurrency, hardware,
 
 ### From Concepts to Practice
 
-The provider-comparison practical measures the same bounded task across selected serving paths. Compare quality and operational evidence together, include failures and rate limits, and state which trade-off drives the recommendation. The fastest response is not the best choice when it cannot meet reliability, privacy, or quality requirements.
+The provider-comparison practical counts the work saved by a cache, simulates serving several requests together, and applies one decision method to invented provider profiles. Replace the profiles with your own dated measurements before you make a real choice. Compare quality and operational evidence together, include failures, and state which trade-off drives the recommendation. The fastest response is not the best choice when it cannot meet reliability, privacy, or quality requirements.
 
 ### Suggested Readings
 
@@ -151,8 +151,8 @@ The public Lab notebooks connect each decision to reproducible evidence.
 | --- | --- | --- |
 | M07A | [Fine-tuning LLM notebook](https://github.com/tulip-lab/agentic-AI-lab/blob/develop/M07-Model-Adaptation/Jupyter/M07A-Finetuning-LLM.ipynb) | Baseline, dataset, adaptation configuration, and held-out results |
 | M07B | [Fine-tuning and forgetting notebook](https://github.com/tulip-lab/agentic-AI-lab/blob/develop/M07-Model-Adaptation/Jupyter/M07B-Finetuning-Forgetting.ipynb) | Target gains, retained behaviour, regressions, and rollback |
-| M07C | [Diffusion customisation notebook](https://github.com/tulip-lab/agentic-AI-lab/blob/develop/M07-Model-Adaptation/Jupyter/M07C-Diffusion-Customization.ipynb) | Conditioning, output sets, provenance, and image risks |
-| M07D | [Speech generation notebook](https://github.com/tulip-lab/agentic-AI-lab/blob/develop/M07-Model-Adaptation/Jupyter/M07D-Speech-Generation.ipynb) | Intelligibility, naturalness, identity, consent, and disclosure |
+| M07C | [Diffusion customisation notebook](https://github.com/tulip-lab/agentic-AI-lab/blob/develop/M07-Model-Adaptation/Jupyter/M07C-Diffusion-Customization.ipynb) | Copying, matching, changed concepts, and permission |
+| M07D | [Speech generation notebook](https://github.com/tulip-lab/agentic-AI-lab/blob/develop/M07-Model-Adaptation/Jupyter/M07D-Speech-Generation.ipynb) | Measured sound, marking, consent, and disclosure |
 | M07E | [Inference and provider comparison notebook](https://github.com/tulip-lab/agentic-AI-lab/blob/develop/M07-Model-Adaptation/Jupyter/M07E-FastInference-ProviderComparison.ipynb) | Quality, latency, throughput, cost, privacy, and reliability |
 
 ## Further Reference Resources

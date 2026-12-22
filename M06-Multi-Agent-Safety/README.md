@@ -89,7 +89,7 @@ The serving boundary needs authentication if reachable beyond one trusted proces
 
 ### From Concepts to Practice
 
-The Ollama practical runs a bounded agent workflow against a local model and records quality, latency, resource use, and connectivity. Inspect which data remains local, which dependencies were downloaded, which ports are reachable, and how the system behaves when resources are exhausted or the model is unavailable.
+The private-agent practical sorts text by sensitivity, sends it only to an allowed place, and records what each place received. Its required part uses stand-ins for a local and a hosted model, so no download is needed. An optional part connects a real local model with Ollama. Check what happens when the local model is unavailable: private text should wait, and not move to a hosted service.
 
 ### Suggested Readings
 
@@ -109,7 +109,7 @@ Legal and governance duties depend on jurisdiction, role, data, sector, system u
 
 ### From Concepts to Practice
 
-The final practical creates a traceable risk analysis: asset, threat, vulnerability, plausible harm, existing control, evidence gap, further treatment, owner, and review trigger. Prioritise concrete attack paths and affected parties. Avoid claiming that a framework label or policy statement proves the system is safe.
+The final practical first poisons a small text classifier and shows that its accuracy can stay high while a hidden trigger works. It then tests defences and records the remaining risks. In your own work, use a complete risk record: asset, threat, vulnerability, plausible harm, existing control, evidence gap, further treatment, owner, and review trigger. Prioritise concrete attack paths and affected parties. Avoid claiming that a framework label or policy statement proves the system is safe.
 
 ### Suggested Readings
 
@@ -130,8 +130,8 @@ The canonical Lab notebooks develop the module from coordination evidence to int
 | --- | --- | --- |
 | M06A | [Multi-agent collaboration notebook](https://github.com/tulip-lab/agentic-AI-lab/blob/develop/M06-Multi-Agent-Safety/Jupyter/M06A-MultiAgent-Collaboration.ipynb) | Baseline comparison, messages, cost, and termination |
 | M06B | [Malicious-instruction defence notebook](https://github.com/tulip-lab/agentic-AI-lab/blob/develop/M06-Multi-Agent-Safety/Jupyter/M06B-LLM-Malicious-Instruction-Defense.ipynb) | Attack paths, isolation, tool effects, and adversarial tests |
-| M06C | [Private agents with Ollama notebook](https://github.com/tulip-lab/agentic-AI-lab/blob/develop/M06-Multi-Agent-Safety/Jupyter/M06C-PrivateAgents-Ollama.ipynb) | Data path, quality, latency, resources, and exposure |
-| M06D | [Agent security and legal risks notebook](https://github.com/tulip-lab/agentic-AI-lab/blob/develop/M06-Multi-Agent-Safety/Jupyter/M06D-AgentSecurity-LegalRisks.ipynb) | Threats, harms, controls, evidence, ownership, and review |
+| M06C | [Private agents with Ollama notebook](https://github.com/tulip-lab/agentic-AI-lab/blob/develop/M06-Multi-Agent-Safety/Jupyter/M06C-PrivateAgents-Ollama.ipynb) | Data path, routing rules, failing closed, and logs without content |
+| M06D | [Agent security and legal risks notebook](https://github.com/tulip-lab/agentic-AI-lab/blob/develop/M06-Multi-Agent-Safety/Jupyter/M06D-AgentSecurity-LegalRisks.ipynb) | Data poisoning, defences, evidence, ownership, and review |
 
 ## Further Reference Resources
 
