@@ -8,9 +8,9 @@
 | --- | --- |
 | S01 | 生成式 AI 与智能体：基础、能力边界与商科应用 |
 | S02 | AI Engineering：从提示词到智能体系统 |
-| S03 | AI赋能课程建设与教学资源开发 |
-| S04 | AI赋能作业设计、预批改与教学评价 |
-| S05 | AI赋能科研、论文协作与学术评审 |
+| S03 | AI赋能课程方案设计与考核对齐 |
+| S04 | AI赋能考试设计、审题与复习材料 |
+| S05 | AI赋能论文指导与导师评审 |
 
 S01–S05 是本系列的专题编号；M01–M08 是 FLIP 共享技术模块编号。每个专题可结合多个技术模块。下列参考材料中的链接可直接查阅；不带链接的名称用于说明专题实践方向。
 
@@ -38,40 +38,40 @@ S01–S05 是本系列的专题编号；M01–M08 是 FLIP 共享技术模块编
 
 **专题实践**：沿用 S01 的虚构课堂活动，在同一份 Flowise 画布中循序试用对话、计算、搜索、RAG 与 MCP；随后让智能体起草教学活动、独立审核并按反馈限次修订，生成供教师核查的 Markdown 文件。参训教师核对工具轨迹、资料来源和停止条件。
 
-## S03 AI赋能课程建设与教学资源开发
+## S03 AI赋能课程方案设计与考核对齐
 
-围绕课程学习目标，探讨 AI 如何支持大纲、教学活动、讲义、课件与练习的设计，以及课程知识助手如何利用已有资料支持教学。以 Data Privacy 课程为案例，讨论隐私泄露、数据泄密与差分隐私的不同边界，核查生成内容的准确性、资料来源与教学适切性，并讨论向商科课程的迁移。
+围绕课程学习目标，探讨 AI 如何协助起草课程大纲，并检查课时内容、作业与考试是否与学习结果一致。以 Data Privacy 课程为案例，讨论隐私泄露、数据泄密与差分隐私的不同边界，核查生成内容的准确性、资料来源与教学适切性，并讨论向商科课程的迁移。
 
-**主要内容**：课程目标与教学活动对齐；课程知识助手；讲义与练习设计；Slidev 课件；教学内容审核与来源核查。
+**主要内容**：可观察的学习结果；课时内容与学习结果、作业、考试的对齐；起草与复核的角色分工；来源核查与教师采用决定。
 
 **技术模块**：[M03 上下文与编排](https://github.com/tulip-lab/agentic-AI/blob/develop/M03-Context-Orchestration/README.md)；[M05 知识与状态智能体](https://github.com/tulip-lab/agentic-AI/blob/develop/M05-Knowledge-Agents/README.md)；[M08 智能体工程](https://github.com/tulip-lab/agentic-AI/blob/develop/M08-Agent-Engineering/README.md)。
 
 **Lab 参考**：[M03C Flowise 课程资料检索](https://github.com/tulip-lab/agentic-AI-lab/blob/develop/M03-Context-Orchestration/Flowise/M03C-Flowise-RAG-Public-Unit-Docs.md)；[M05B 课程知识助手](https://github.com/tulip-lab/agentic-AI-lab/blob/develop/M05-Knowledge-Agents/Jupyter/M05B-RAG-CourseMaterials-Assistant.ipynb)；[课程资源贯通实践（L1/L2）](https://github.com/tulip-lab/agentic-AI-lab/tree/develop/M05-Knowledge-Agents/Applications/course-rag)。
 
-**专题实践**：Data Privacy 课程案例（隐私泄露、数据泄密与差分隐私）；Course Design Skill；Lecture Planning Skill；Slidev 教学资源生成。
+**专题实践**：在 Hermes 看板上由起草与复核两个角色协作，为 Data Privacy 课程（隐私泄露、数据泄密与差分隐私）设计十四学时中英文课程方案及学习结果—课时—作业—考试对齐，教师在看板上作采用或再审决定；也可迁移到自己的商科课程单元。
 
-## S04 AI赋能作业设计、预批改与教学评价
+## S04 AI赋能考试设计、审题与复习材料
 
-探讨 AI 如何支持作业说明、评价标准和反馈设计，介绍多角色审核在改进作业质量与评价一致性中的作用。结合工作流与多智能体方法，分析从作业设计、审核到预批改的过程，重视证据、公平性和教师的最终判断。
+探讨 AI 如何支持考试蓝图、试题和评价标准的设计，介绍并行拟题与独立复核在改进试题质量中的作用。分析从蓝图、拟题、教师审题到学生复习材料的过程，区分内部评价材料与学生可见内容，重视证据、公平性和教师的最终判断。
 
-**主要内容**：Assignment Design；Rubrics；作业发布与审核流程；预批改反馈；多智能体审核；评分一致性与人工负责。
+**主要内容**：考试蓝图；试题与 Rubric；并行拟题与复核；教师审题；内部评价材料与学生复习材料的边界；预批改（选做）与人工负责。
 
 **技术模块**：[M03 上下文与编排](https://github.com/tulip-lab/agentic-AI/blob/develop/M03-Context-Orchestration/README.md)；[M06 多智能体与安全](https://github.com/tulip-lab/agentic-AI/blob/develop/M06-Multi-Agent-Safety/README.md)；[M08 智能体工程](https://github.com/tulip-lab/agentic-AI/blob/develop/M08-Agent-Engineering/README.md)。
 
 **Lab 参考**：[M03D Flowise AgentFlow 与安全工具](https://github.com/tulip-lab/agentic-AI-lab/blob/develop/M03-Context-Orchestration/Flowise/M03D-Flowise-AgentFlow-Safe-Tools.md)；[M06A 多智能体协作](https://github.com/tulip-lab/agentic-AI-lab/blob/develop/M06-Multi-Agent-Safety/Jupyter/M06A-MultiAgent-Collaboration.ipynb)；[M08A 评价方法](https://github.com/tulip-lab/agentic-AI-lab/blob/develop/M08-Agent-Engineering/Jupyter/M08A-HuggingFace-Evaluation.ipynb)。
 
-**专题实践**：以同一 Data Privacy 情境设计 Assignment Design Skill、Rubric、合成作业预批改与多角色审核。
+**专题实践**：沿用 S03 的课程方案，在 Hermes 看板上完成模拟考试蓝图、并行拟题与复核、教师审题，再生成不泄露试题的复习范围、讲义与 Slidev 课件；合成作业预批改为选做。
 
-## S05 AI赋能科研、论文协作与学术评审
+## S05 AI赋能论文指导与导师评审
 
-围绕研究问题、文献证据和学术表达，探讨智能体在研究规划、论文写作与模拟同行评审中的应用。分析研究主张与证据的关系，讨论多角色评审、意见汇总和分歧处理，以及协作效果、成本与可复现性的评价。
+围绕导师对论文的理解、评审与反馈，探讨智能体如何协助综合论文内容、提出有原文依据的意见。分析研究主张与证据的关系，讨论分项评审、意见核验和分歧处理，并由导师在每一阶段决定是否继续。
 
-**主要内容**：文献与证据整理；研究计划；学术写作协作；模拟 Peer Review 与 Meta-Review；可复现性；质量与效率评价。
+**主要内容**：先理解论文再评审；分项评审与意见核验；作者声称、证据与建议的区分；批注与作者回应；导师决定与人工负责。
 
 **技术模块**：[M04 智能体编程与工具](https://github.com/tulip-lab/agentic-AI/blob/develop/M04-Agent-Programming/README.md)；[M05 知识与状态智能体](https://github.com/tulip-lab/agentic-AI/blob/develop/M05-Knowledge-Agents/README.md)；[M06 多智能体与安全](https://github.com/tulip-lab/agentic-AI/blob/develop/M06-Multi-Agent-Safety/README.md)；[M08 智能体工程](https://github.com/tulip-lab/agentic-AI/blob/develop/M08-Agent-Engineering/README.md)。
 
 **Lab 参考**：[M04D 研究与写作智能体](https://github.com/tulip-lab/agentic-AI-lab/blob/develop/M04-Agent-Programming/Jupyter/M04D-LeadResearch-WritingAgent.ipynb)；[M05A 检索与证据基础](https://github.com/tulip-lab/agentic-AI-lab/blob/develop/M05-Knowledge-Agents/Jupyter/M05A-Basic-RAG-System.ipynb)；[M06A 多智能体协作](https://github.com/tulip-lab/agentic-AI-lab/blob/develop/M06-Multi-Agent-Safety/Jupyter/M06A-MultiAgent-Collaboration.ipynb)。
 
-**专题实践**：围绕 Data Privacy 的合成研究问题，制作证据表、研究计划、模拟同行评审与 Meta-Review。
+**专题实践**：使用可复用的导师评审 Skill，在 Hermes 看板上对本人获准论文或课程提供的合成英文稿件完成论文综合说明、分项评审与核验，并在每一阶段作出导师决定；批注、作者回应与 Bot 往返可课后接续。
 
 想进一步研究隐私推断、原始记录保护与差分隐私机制，可阅读[Data Privacy L1–L3 实验](https://github.com/tulip-lab/agentic-AI-lab/tree/develop/M06-Multi-Agent-Safety/Applications/data-privacy)；它不是完成 S01–S02 教师实践的前置条件。S03 的[课程资源贯通实践](https://github.com/tulip-lab/agentic-AI-lab/tree/develop/M05-Knowledge-Agents/Applications/course-rag)提供教学资源设计路线。工具选择与实践建议见[实践与工具](lab-map.md)。
