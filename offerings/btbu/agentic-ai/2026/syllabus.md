@@ -40,7 +40,7 @@ S01–S05 是本系列的专题编号；M01–M08 是 FLIP 共享技术模块编
 
 ## S03 AI赋能课程方案设计与考核对齐
 
-围绕课程学习目标，探讨 AI 如何协助起草课程大纲，并检查课时内容、作业与考试是否与学习结果一致。以 Data Privacy 课程为案例，讨论隐私泄露、数据泄密与差分隐私的不同边界，核查生成内容的准确性、资料来源与教学适切性，并讨论向商科课程的迁移。
+围绕课程学习目标，探讨 AI 如何协助起草课程大纲，并检查课时内容、作业与考试是否与学习结果一致。以商科课程《商业数据分析》为案例，核查生成内容的准确性、资料来源与教学适切性，并讨论如何迁移到自己的课程；Data Privacy 课程可作为另一选择。
 
 **主要内容**：可观察的学习结果；课时内容与学习结果、作业、考试的对齐；起草与复核的角色分工；来源核查与教师采用决定。
 
@@ -48,7 +48,7 @@ S01–S05 是本系列的专题编号；M01–M08 是 FLIP 共享技术模块编
 
 **Lab 参考**：[M03C Flowise 课程资料检索](https://github.com/tulip-lab/agentic-AI-lab/blob/develop/M03-Context-Orchestration/Flowise/M03C-Flowise-RAG-Public-Unit-Docs.md)；[M05B 课程知识助手](https://github.com/tulip-lab/agentic-AI-lab/blob/develop/M05-Knowledge-Agents/Jupyter/M05B-RAG-CourseMaterials-Assistant.ipynb)；[课程资源贯通实践（L1/L2）](https://github.com/tulip-lab/agentic-AI-lab/tree/develop/M05-Knowledge-Agents/Applications/course-rag)。
 
-**专题实践**：在 Hermes 看板上由起草与复核两个角色协作，为 Data Privacy 课程（隐私泄露、数据泄密与差分隐私）设计十四学时中英文课程方案及学习结果—课时—作业—考试对齐，教师在看板上作采用或再审决定；也可迁移到自己的商科课程单元。
+**专题实践**：在 Hermes 看板上由起草与复核两个角色协作，为《商业数据分析》课程（客户细分、模型评价、A/B 测试与客户数据隐私）设计十四学时中英文课程方案及学习结果—课时—作业—考试对齐，教师在看板上作采用或再审决定；也可迁移到自己的商科课程单元。
 
 ## S04 AI赋能考试设计、审题与复习材料
 
